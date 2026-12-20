@@ -13,3 +13,10 @@
 
 ### 3. Sesión del PdV cerrada
 ![Sesión del PdV cerrada](capturas/cerrada.png)
+
+### 4. LdM del PC Oficina con su ruta
+![Componentes del PC Oficina con su ruta](capturas/componentes.png)
+![Operaciones del PC Oficina con su ruta](capturas/operaciones.png)
+
+### 5. Orden de producción en estado Hecho
+![Orden de producción en estado Hecho](capturas/oficina.png)
